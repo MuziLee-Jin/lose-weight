@@ -1,0 +1,325 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.hero {
+  padding: 16px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  backdrop-filter: blur(8px);
+}
+
+.hero-title {
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.55);
+}
+
+.hero-weight {
+  margin-top: 6px;
+  font-size: 36px;
+  font-weight: 700;
+  color: rgba(0, 0, 0, 0.88);
+}
+
+.hero-sub {
+  margin-top: 6px;
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.55);
+}
+
+.primary-btn {
+  margin-top: 12px;
+  width: 100%;
+  border: 0;
+  height: 44px;
+  border-radius: 12px;
+  background: #2f54eb;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.ghost-btn {
+  width: 100%;
+  border: 1px solid rgba(47, 84, 235, 0.3);
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(47, 84, 235, 0.08);
+  color: #2f54eb;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.btn-row {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+}
+
+.btn-row .ghost-btn {
+  height: 40px;
+  font-size: 14px;
+}
+
+.ghost-btn:disabled {
+  opacity: 0.5;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.card {
+  padding: 14px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+}
+
+.card-label {
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.55);
+}
+
+.card-value {
+  margin-top: 6px;
+  font-size: 18px;
+  font-weight: 700;
+  color: rgba(0, 0, 0, 0.88);
+}
+
+.list {
+  padding: 14px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+}
+
+.list-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: rgba(0, 0, 0, 0.88);
+}
+
+.list-empty {
+  margin-top: 10px;
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.55);
+}
+
+.list-item {
+  margin-top: 10px;
+  width: 100%;
+  border: 0;
+  background: rgba(0, 0, 0, 0.02);
+  padding: 12px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+}
+
+.list-item-date {
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.88);
+}
+
+.list-item-note {
+  margin-top: 4px;
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.55);
+}
+
+.list-item-right {
+  font-size: 14px;
+  font-weight: 700;
+  color: rgba(0, 0, 0, 0.88);
+}
+
+.page-title {
+  font-size: 18px;
+  font-weight: 800;
+  color: rgba(0, 0, 0, 0.88);
+}
+
+.form {
+  padding: 14px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field-label {
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.55);
+}
+
+.field-input {
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  padding: 0 12px;
+  font-size: 16px;
+  outline: none;
+  background: white;
+  color: rgba(0, 0, 0, 0.88);
+}
+
+.chart-wrap {
+  margin-top: 10px;
+}
+
+.share-card-hidden {
+  position: fixed;
+  left: -9999px;
+  top: 0;
+  width: 360px;
+}
+
+.share-card {
+  width: 360px;
+  padding: 16px;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #f2f5ff 0%, #ffffff 70%);
+  box-sizing: border-box;
+}
+
+.share-title {
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.55);
+}
+
+.share-weight {
+  margin-top: 8px;
+  font-size: 34px;
+  font-weight: 800;
+  color: rgba(0, 0, 0, 0.88);
+}
+
+.share-metrics {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.share-metric {
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.03);
+}
+
+.share-metric-label {
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.55);
+}
+
+.share-metric-value {
+  margin-top: 6px;
+  font-size: 16px;
+  font-weight: 800;
+  color: rgba(0, 0, 0, 0.88);
+}
+
+.share-foot {
+  margin-top: 16px;
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.45);
+}
+
+.share-img {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+}
+
+.progress-meta {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+}
+
+.progress-meta-row {
+  padding: 10px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.03);
+}
+
+.progress-meta-label {
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.55);
+}
+
+.progress-meta-value {
+  margin-top: 4px;
+  font-size: 14px;
+  font-weight: 800;
+  color: rgba(0, 0, 0, 0.88);
+}
+
+.progress-bar-wrap {
+  margin-top: 12px;
+}
+
+.progress-foot {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.55);
+}
+
+.progress-foot-left {
+  color: rgba(0, 0, 0, 0.75);
+  font-weight: 700;
+}
+
+.period-grid {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.period-item {
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.03);
+}
+
+.period-title {
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.55);
+}
+
+.period-value {
+  margin-top: 6px;
+  font-size: 16px;
+  font-weight: 800;
+  color: rgba(0, 0, 0, 0.88);
+}
+
+.period-sub {
+  margin-top: 6px;
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.55);
+}

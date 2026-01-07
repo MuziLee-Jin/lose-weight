@@ -1,0 +1,20 @@
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  background-color: #f7f8fa;
+}
+
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(180deg, #f2f5ff 0%, #f7f8fa 40%, #ffffff 100%);
+}
+
+.app-main {
+  flex: 1;
+  padding: 12px 12px 64px;
+  box-sizing: border-box;
+}
